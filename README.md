@@ -26,7 +26,7 @@ Developed a multiple linear regression model to quantify the associations betwee
 
 Analyzed approximately 12,500 deliveries and 59,000 items across FastMart and grocery stores, identifying opportunities to reduce missing items, late deliveries, and cancellations.
 
-### 4. [Dashboarding: Superstore Sales & Profitability Analytics](https://github.com/franciselicano/superstore-sales-profitability-analytics)
+### 4. [Dashboard: Superstore Sales & Profitability Analytics](https://github.com/franciselicano/superstore-sales-profitability-analytics)
 **PostgreSQL | Tableau**
 
 Developed a PostgreSQL database, SQL transformations, and an interactive Tableau dashboard to analyze sales, profitability, and returns.
