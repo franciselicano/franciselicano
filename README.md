@@ -9,7 +9,7 @@ My interests include business analytics, experimentation, causal inference, and 
 
 ## Featured Projects
 
-### 1. [Experiment: Effect of AI-Authored Survey Invitations on Response Rates](https://github.com/franciselicano/ai-survey-response-experiment)
+### 1. [A/B Test: Effect of AI-Authored Survey Invitations on Response Rates](https://github.com/franciselicano/ai-survey-response-experiment)
 **R | Experimental Design | Causal Inference | Randomization Inference | Power Analysis**
 
 Designed and conducted a matched-pair cluster-randomized experiment comparing survey response rates between AI-authored and human-authored invitations, using randomization inference and simulation-based power analysis.
