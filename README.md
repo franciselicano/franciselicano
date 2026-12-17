@@ -31,6 +31,11 @@ Analyzed approximately 12,500 deliveries and 59,000 items across FastMart and gr
 
 Developed a PostgreSQL database, SQL transformations, and an interactive Tableau dashboard to analyze sales, profitability, and returns.
 
+### 5. [Email Marketing Campaign Measurement and Optimization](https://github.com/franciselicano/email-marketing-campaign-optimization)
+**A/B Testing | Causal Inference | Uplift Analysis | Customer Segmentation | Python**
+
+In Progress: Analyzing a randomized email marketing experiment to measure incremental lift in website visits, conversions, and revenue, and identify opportunities to optimize customer targeting.
+
 ## Technical Skills
 
 - **Programming:** Python, R, SQL
